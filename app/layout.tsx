@@ -11,21 +11,6 @@ import {
 } from "@/lib/constants";
 import "./globals.css";
 
-function siteUrl(): URL {
-  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-  const deploymentHost = process.env.VERCEL_URL;
-
-  if (productionHost) {
-    return new URL(`https://${productionHost}`);
-  }
-
-  if (deploymentHost) {
-    return new URL(`https://${deploymentHost}`);
-  }
-
-  return new URL("http://localhost:3000");
-}
-
 const pretendard = localFont({
   src: [
     {
@@ -46,12 +31,20 @@ const pretendard = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: siteUrl(),
+  metadataBase: new URL("https://gyeoteon.ongyeot.kr"),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   applicationName: BRAND_KO,
   authors: [{ name: GROUP_EN, url: "mailto:" + OFFICIAL_EMAIL }],
   keywords: [BRAND_KO, BRAND_EN, GROUP_KO, GROUP_EN, "노령견", "노령묘", "방문 돌봄", "퇴원 케어"],
+  alternates: {
+    canonical: "/",
+  },
+  verification: {
+    other: {
+      "naver-site-verification": "dfab5e6729f25acf99601b7ad16dd5875947f21f",
+    },
+  },
   openGraph: {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
