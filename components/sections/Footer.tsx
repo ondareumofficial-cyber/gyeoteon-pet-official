@@ -1,3 +1,4 @@
+import { PhoneInquiryButton } from "@/components/sections/PhoneInquiryButton";
 import { Container } from "@/components/ui/Container";
 import { BRAND_EN, BRAND_KO, GROUP_EN, GROUP_KO, OFFICIAL_EMAIL } from "@/lib/constants";
 
@@ -17,13 +18,17 @@ export function Footer() {
           </p>
         </div>
         <div className="text-sm leading-relaxed">
-          <p className="font-bold text-white/80">공식 메일</p>
+          <p className="font-bold text-white">대표 강에버</p>
+          <p className="mt-4 font-bold text-white/80">공식 메일</p>
           <a
             href={`mailto:${OFFICIAL_EMAIL}`}
             className="mt-1 inline-flex min-h-11 items-center font-bold underline decoration-white/40 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             {OFFICIAL_EMAIL}
           </a>
+          <div className="mt-4">
+            <PhoneInquiryButton />
+          </div>
           <p className="mt-4 text-white/75">© 2026 {GROUP_EN}</p>
         </div>
       </Container>
