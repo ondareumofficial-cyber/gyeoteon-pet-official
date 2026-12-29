@@ -14,7 +14,7 @@ npm run build
 npm run dev
 ```
 
-Next.js 16.5.1 App Router, TypeScript, Tailwind CSS. Vercel 기본 설정으로 배포할 수 있습니다.
+Next.js 16.5.3 App Router, TypeScript, Tailwind CSS. Vercel 기본 설정으로 배포할 수 있습니다.
 
 ## 문의 시트
 
